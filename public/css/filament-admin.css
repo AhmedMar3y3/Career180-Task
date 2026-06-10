@@ -1,0 +1,409 @@
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+    background: #0b1220;
+    color: #e2e8f0;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+svg {
+    max-width: 1.15rem;
+    max-height: 1.15rem;
+}
+
+.fi-layout {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.16), transparent 28%),
+        radial-gradient(circle at top right, rgba(129, 140, 248, 0.14), transparent 24%),
+        linear-gradient(180deg, #0b1220 0%, #111827 100%);
+}
+
+.fi-topbar,
+.fi-sidebar,
+.fi-header,
+.fi-breadcrumbs {
+    display: none !important;
+}
+
+.fi-main {
+    width: 100%;
+    max-width: none !important;
+    padding: 1.5rem 2rem;
+    background: transparent;
+}
+
+.fi-main > .mx-auto,
+.fi-main .fi-page {
+    width: 100%;
+    max-width: none !important;
+}
+
+.fi-page {
+    color: #e2e8f0;
+}
+
+.fi-page a {
+    color: #c4b5fd;
+}
+
+.fi-ta-table {
+    overflow: hidden;
+    border-radius: 1rem;
+    background: rgba(15, 23, 42, 0.88);
+    border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.fi-ta-header-cell {
+    background: rgba(30, 41, 59, 0.96);
+    color: #cbd5e1;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.fi-ta-cell,
+.fi-ta-text {
+    color: #e2e8f0;
+}
+
+.fi-ta-row {
+    border-color: rgba(148, 163, 184, 0.1);
+}
+
+.fi-ta-row:hover {
+    background: rgba(30, 41, 59, 0.62);
+}
+
+.revenue-overview {
+    display: grid;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.revenue-shell {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding: 1.15rem 1.25rem;
+    background: rgba(15, 23, 42, 0.86);
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    border-radius: 1.15rem;
+    box-shadow: 0 18px 50px rgba(2, 6, 23, 0.32);
+}
+
+.revenue-panel,
+.revenue-hero {
+    width: 100%;
+}
+
+.revenue-shell__eyebrow {
+    color: #93c5fd;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.revenue-shell__title {
+    margin: 0.25rem 0 0;
+    color: #fff;
+    font-size: 1.45rem;
+    line-height: 1.1;
+}
+
+.revenue-tabs {
+    display: inline-flex;
+    gap: 0.45rem;
+    padding: 0.35rem;
+    background: rgba(2, 6, 23, 0.45);
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    border-radius: 999px;
+}
+
+.revenue-tab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.35rem;
+    padding: 0 1rem;
+    color: #cbd5e1 !important;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-decoration: none !important;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    transition: all 160ms ease;
+}
+
+.revenue-tab:hover {
+    color: #fff !important;
+    background: rgba(148, 163, 184, 0.12);
+}
+
+.revenue-tab.is-active {
+    color: #0f172a !important;
+    background: linear-gradient(135deg, #bae6fd, #c4b5fd);
+    border-color: rgba(255, 255, 255, 0.22);
+    box-shadow: 0 10px 24px rgba(129, 140, 248, 0.2);
+}
+
+.revenue-hero,
+.revenue-panel {
+    overflow: hidden;
+    background: rgba(15, 23, 42, 0.82);
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    border-radius: 1.15rem;
+    box-shadow: 0 24px 80px rgba(2, 6, 23, 0.45);
+}
+
+.revenue-hero__bar {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.5rem 1.75rem;
+    background: linear-gradient(180deg, rgba(30, 41, 59, 0.96), rgba(15, 23, 42, 0.96));
+    border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.revenue-hero__eyebrow {
+    color: #93c5fd;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.revenue-hero__title {
+    margin: 0.35rem 0 0;
+    color: #fff;
+    font-size: clamp(1.75rem, 3vw, 2.45rem);
+    line-height: 1.1;
+}
+
+.revenue-hero__meta,
+.revenue-row__meta,
+.revenue-stat__label {
+    color: #94a3b8;
+}
+
+.revenue-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px;
+    background: rgba(148, 163, 184, 0.14);
+}
+
+.revenue-metric {
+    padding: 1.35rem 1.5rem;
+    background: rgba(15, 23, 42, 0.93);
+}
+
+.revenue-metric__label {
+    color: #94a3b8;
+    font-size: 0.82rem;
+}
+
+.revenue-metric__value {
+    margin-top: 0.55rem;
+    color: #fff;
+    font-size: 1.85rem;
+    font-weight: 800;
+}
+
+.revenue-metric__rule {
+    margin-top: 1rem;
+    height: 4px;
+    border-radius: 999px;
+}
+
+.tone-emerald { background: #10b981; }
+.tone-sky { background: #38bdf8; }
+.tone-indigo { background: #818cf8; }
+.tone-rose { background: #fb7185; }
+
+.revenue-columns {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 1.5rem;
+}
+
+.revenue-panel__head {
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.revenue-panel__head--split {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.revenue-panel__title,
+.revenue-row__name,
+.revenue-stat__value {
+    color: #fff;
+    font-weight: 700;
+}
+
+.revenue-panel__title {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.revenue-panel__subtitle {
+    margin: 0.3rem 0 0;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.revenue-pill,
+.revenue-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 1.7rem;
+    padding: 0 0.7rem;
+    color: #bfdbfe;
+    background: rgba(59, 130, 246, 0.13);
+    border: 1px solid rgba(96, 165, 250, 0.22);
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.revenue-badge--status {
+    color: #bbf7d0;
+    background: rgba(16, 185, 129, 0.13);
+    border-color: rgba(52, 211, 153, 0.24);
+    text-transform: capitalize;
+}
+
+.revenue-row {
+    display: grid;
+    grid-template-columns: minmax(12rem, 1fr) auto;
+    gap: 1rem;
+    align-items: center;
+    padding: 1rem 1.25rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.09);
+}
+
+.revenue-row:first-child {
+    border-top: 0;
+}
+
+.revenue-row__meta {
+    margin-top: 0.25rem;
+    font-size: 0.88rem;
+}
+
+.revenue-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(7rem, 1fr));
+    gap: 0.9rem;
+}
+
+.revenue-stat__label {
+    font-size: 0.76rem;
+}
+
+.revenue-stat__value {
+    margin-top: 0.35rem;
+    white-space: nowrap;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.capitalize {
+    text-transform: capitalize;
+}
+
+.revenue-table-wrap {
+    overflow-x: auto;
+}
+
+.revenue-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px;
+}
+
+.revenue-table th,
+.revenue-table td {
+    padding: 0.95rem 1rem;
+    text-align: left;
+    border-top: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.revenue-table thead th {
+    color: #cbd5e1;
+    background: rgba(30, 41, 59, 0.65);
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.revenue-table tbody tr:hover {
+    background: rgba(30, 41, 59, 0.42);
+}
+
+.revenue-table td {
+    color: #e2e8f0;
+    font-size: 0.92rem;
+}
+
+.revenue-empty {
+    padding: 2rem !important;
+    color: #94a3b8 !important;
+    text-align: center !important;
+}
+
+@media (max-width: 1100px) {
+    .revenue-metrics,
+    .revenue-columns,
+    .revenue-shell {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .revenue-shell {
+        display: grid;
+    }
+
+    .revenue-grid {
+        grid-template-columns: repeat(2, minmax(7rem, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .fi-main {
+        padding: 1rem;
+    }
+
+    .revenue-hero__bar,
+    .revenue-row {
+        grid-template-columns: 1fr;
+        display: grid;
+    }
+
+    .revenue-metrics,
+    .revenue-columns,
+    .revenue-grid,
+    .revenue-tabs {
+        grid-template-columns: 1fr;
+    }
+
+    .revenue-tabs {
+        display: grid;
+        border-radius: 1rem;
+    }
+}
